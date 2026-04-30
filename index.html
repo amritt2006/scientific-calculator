@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+
+    <!-- Link CSS -->
+    <link rel="stylesheet" href="calci.css">
+</head>
+<body>
+
+<!-- Main container -->
+<div class="container">
+
+    <!-- Display screen -->
+    <div class="display">
+        <input id="screen" type="text" placeholder="0">
+    </div>
+
+    <!-- Buttons section -->
+    <div class="btns">
+
+        <!-- Row 1 -->
+        <div class="row">
+            <button class="btn" id="ce" onclick="backspc()">CE</button>
+            <button class="btn" onclick="fact()">x!</button>
+            <button class="btn">(</button>
+            <button class="btn">)</button>
+            <button class="btn">%</button>
+            <button class="btn" id="ac" onclick="screen.value=''">AC</button>
+        </div>
+
+        <!-- Row 2 -->
+        <div class="row">
+            <button class="btn" onclick="sin()">sin</button>
+            <button class="btn" onclick="pi()">π</button>
+            <button class="btn">7</button>
+            <button class="btn">8</button>
+            <button class="btn">9</button>
+            <button class="btn">÷</button>
+        </div>
+
+        <!-- Row 3 -->
+        <div class="row">
+            <button class="btn" onclick="cos()">cos</button>
+            <button class="btn" onclick="log()">log</button>
+            <button class="btn">4</button>
+            <button class="btn">5</button>
+            <button class="btn">6</button>
+            <button class="btn">×</button>
+        </div>
+
+        <!-- Row 4 -->
+        <div class="row">
+            <button class="btn" onclick="tan()">tan</button>
+            <button class="btn" onclick="sqrt()">√</button>
+            <button class="btn">1</button>
+            <button class="btn">2</button>
+            <button class="btn">3</button>
+            <button class="btn">-</button>
+        </div>
+
+        <!-- Row 5 -->
+        <div class="row">
+            <button class="btn" onclick="e()">e</button>
+            <button class="btn" onclick="pow()">
+                x<span style="position: relative; bottom: .4em; font-size: 10px;">y</span>
+            </button>
+            <button class="btn">0</button>
+            <button class="btn">.</button>
+            <button class="btn" id="eval">=</button>
+            <button class="btn">+</button>
+        </div>
+
+    </div>
+</div>
+
+<!-- Link JS -->
+<script src="calci.js"></script>
+
+</body>
+</html>
