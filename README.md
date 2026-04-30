@@ -72,7 +72,7 @@ Scientific-Calculator/
 ### 🔹 Clone the repository
 
 ```bash
-git clone https://github.com/your-username/scientific-calculator.git
+git clone https://github.com/amritt2006/scientific-calculator.git
 ```
 
 ### 🔹 Navigate to project folder
@@ -105,8 +105,8 @@ It is fine for learning purposes but **not recommended for production use** due 
 
 ## 👨‍💻 Author
 
-**Your Name**
-GitHub: https://github.com/your-username
+Author: Amrit Raj Singh
+GitHub: https://github.com/amritt2006
 
 ---
 
