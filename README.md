@@ -106,6 +106,7 @@ It is fine for learning purposes but **not recommended for production use** due 
 ## 👨‍💻 Author
 
 Author: Amrit Raj Singh
+<br>
 GitHub: https://github.com/amritt2006
 
 ---
